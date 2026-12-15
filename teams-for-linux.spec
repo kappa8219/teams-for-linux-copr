@@ -3,7 +3,7 @@
 %global __requires_exclude_from /opt/teams-for-linux/.*
 
 Name:           teams-for-linux
-Version:        2.34.0
+Version:        2.35.0
 Release:        1%{?dist}
 Summary:        Unofficial Microsoft Teams client for Linux
 License:        GPL-3.0-or-later
@@ -29,7 +29,7 @@ Teams for Linux is an unofficial Microsoft Teams client for Linux using
 Electron. It wraps the Teams web application as a standalone desktop app.
 
 %prep
-echo "29eababcab42c3ebcab7afff4ceb916a55146330c002da964e5eb30796f88023  %{SOURCE0}" | sha256sum --check
+echo "4c49dcb8d016722389fbef9a3b9fb4de5d70b824b39a970d67c7c0173f1e49de  %{SOURCE0}" | sha256sum --check
 
 %install
 rpm2cpio %{SOURCE0} | cpio --extract --make-directories --quiet --directory %{buildroot}
@@ -48,6 +48,9 @@ desktop-file-validate %{buildroot}%{_datadir}/applications/teams-for-linux.deskt
 %{_datadir}/icons/hicolor/*/apps/teams-for-linux.png
 
 %changelog
+* Tue Dec 15 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2.35.0-1
+- Update to Teams for Linux 2.35.0
+
 * Sat Dec 12 2026 OK <4374115+kappa8219@users.noreply.github.com> - 2.34.0-1
 - Update to Teams for Linux 2.34.0
 
