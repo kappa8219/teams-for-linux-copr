@@ -1,5 +1,7 @@
 # Teams for Linux COPR packaging
 
+[![Teams for Linux COPR build status](https://copr.fedorainfracloud.org/coprs/ok8219/teams-for-linux/package/teams-for-linux/status_image/last_build.png)](https://copr.fedorainfracloud.org/coprs/ok8219/teams-for-linux/package/teams-for-linux/)
+
 This repository repackages the official Teams for Linux RPM for Fedora COPR.
 It does not build Teams for Linux from source. The spec downloads the exact
 upstream release asset and verifies its SHA-256 checksum before extracting its
